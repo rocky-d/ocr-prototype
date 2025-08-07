@@ -1,0 +1,9 @@
+*db*
+*log*
+*out*
+*tmp*
+*temp*
+
+.idea/
+.vscode/
+__pycache__/
